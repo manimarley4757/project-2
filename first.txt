@@ -1,0 +1,27 @@
+to create repo 
+
+create new repo 
+create branch 
+dev and dev-stage
+
+clone this repo to local
+ open new window in vscode 
+ click option to clone repo
+
+ paste the repo url with .git at the end  
+select folder to place the repo  folderD/Repo/
+
+
+
+
+
+Git  Commands 
+
+check the branch git branch
+do a git pull (for sync)
+add your changes 
+git status
+git add .
+git status (to check all changes are added )
+git commit -m"Message"
+git push
